@@ -1,0 +1,1 @@
+CREATE TYPE third_party_source AS ENUM ('FREE', 'PREMIUM', 'NONE');
